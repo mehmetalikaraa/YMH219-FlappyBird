@@ -1,0 +1,23 @@
+## Visual Studio & .NET build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+*.tmp
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Runtime score file
+highscore.txt
