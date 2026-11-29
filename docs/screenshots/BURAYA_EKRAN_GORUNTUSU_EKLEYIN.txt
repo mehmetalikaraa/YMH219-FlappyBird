@@ -1,0 +1,3 @@
+Bu klasöre oyunun çalışırken alınan en az 2 ekran görüntüsünü aşağıdaki adlarla ekleyin:
+1. gameplay.png (oyun içi ekran görüntüsü)
+2. gameover.png (Game Over ekranı)
