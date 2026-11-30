@@ -24,6 +24,8 @@ Boşluk ile başla ve yüksel. Çarpışmadan sonra Enter ile yeni oyun aç. Ge�
 
 ![Başlangıç ekranı](docs/01.png)
 
+![Oyun penceresinde uçuş](docs/ucus.jpg)
+
 ![Çarpışma sonrası oyun sonu](docs/02.png)
 
 ## Sınırlamalar ve geliştirme notları
