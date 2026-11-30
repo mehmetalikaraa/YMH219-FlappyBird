@@ -36,10 +36,11 @@ Nesne Tabanlı Programlama (YMH 219) dersi kapsamında C# ve Windows Forms kulla
 
 ## Ekran Görüntüleri
 
-> **Teslim öncesi not:** Oyunu Visual Studio'da çalıştırıp biri oyun içinden, biri de Game Over ekranından olmak üzere 2 ekran görüntüsü alın ve `docs/screenshots/` klasörüne `gameplay.png` ve `gameover.png` adlarıyla kaydedip commit atın.
+[Gece Postası sürümü](https://github.com/mehmetalikaraa/YMH219-FlappyBird/tree/codex/gece-postasi)
 
-![Oyun İçi Ekran Görüntüsü]![alt text](<Ekran görüntüsü 2026-11-29 034724-1.png>)
-![Game Over Ekran Görüntüsü]![alt text](<Ekran görüntüsü 2026-11-29 034747-1.png>)
+![Gece Postası oyun içi uçuş ekranı](docs/screenshots/gece-postasi-ucus.jpg)
+
+![Gece Postası oyun sonu ekranı](docs/screenshots/gece-postasi-oyun-sonu.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
